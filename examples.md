@@ -31,18 +31,30 @@ Affected Components:
 - src/payment/gateway-client.ts
 ```
 
-## Breaking change
+## Breaking change (`!` + footer)
 ```
-refactor(api): replace positional list params with a query object
+refactor(api)!: replace positional list params with a query object
 
 Description:
 - Collapse limit/offset/sort arguments into a single options object
 - Validate the object at the boundary and reject unknown keys
 
-Breaking Changes:
-- listUsers(limit, offset) is removed; callers must pass listUsers({ limit, offset })
-
 Affected Components:
 - src/api/users.ts
 - test/api/users.test.ts
+
+BREAKING CHANGE: listUsers(limit, offset) is removed; pass listUsers({ limit, offset })
+Refs: API-214
+```
+
+## Dependency bump
+```
+build(deps): bump lodash to 4.17.21
+
+Description:
+- Pick up the upstream prototype-pollution fix
+
+Affected Components:
+- package.json
+- package-lock.json
 ```
