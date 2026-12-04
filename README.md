@@ -1,5 +1,7 @@
 # progit-commit
 
+![ProGit-Commit](assets/banner.jpeg)
+
 Agent skill that writes a Conventional Commits message for staged changes into
 `commit.md`. Commit with `git commit -F commit.md`.
 
