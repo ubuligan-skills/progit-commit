@@ -8,6 +8,7 @@ Works with any agent that supports the Agent Skills (`SKILL.md`) format.
 ## Install
 
 ```bash
+npx skills add ubuligan-skills/progit-commit   # any agent (skills.sh)
 skillpool add progit-commit        # Claude Code
 sh install.sh                      # Claude Code, Codex, Junie, Cursor
 sh install.sh codex junie          # selected agents only
