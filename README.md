@@ -1,1 +1,33 @@
 # progit-commit
+
+Agent skill that writes a Conventional Commits message for staged changes into
+`commit.md`. Commit with `git commit -F commit.md`.
+
+Works with any agent that supports the Agent Skills (`SKILL.md`) format.
+
+## Install
+
+```bash
+skillpool add progit-commit        # Claude Code
+sh install.sh                      # Claude Code, Codex, Junie, Cursor
+sh install.sh codex junie          # selected agents only
+```
+
+Manual: copy `SKILL.md` into `<dir>/progit-commit/SKILL.md`.
+
+| Agent | User level | Project level |
+|---|---|---|
+| Claude Code | `~/.claude/skills/` | `.claude/skills/` |
+| Codex (GPT) | `~/.codex/skills/` | `.agents/skills/` |
+| Junie | `~/.junie/skills/` | `.junie/skills/` |
+| Cursor | `~/.cursor/skills/` | `.cursor/skills/` |
+
+Tip: `.agents/skills/` in the repo is shared by Codex and Junie; Cursor also reads
+`.claude/skills/` and `.codex/skills/`.
+
+## Use
+
+Stage changes, then run `/progit-commit` (or ask for a commit message).
+
+---
+Skill by Javid Salimov · Reactivite™ — https://reactivite.vercel.app/
